@@ -1,3 +1,4 @@
+[postgresql入门指南](http://www.ruanyifeng.com/blog/2013/12/getting_started_with_postgresql.html)  
 ### 1.安装postgreSQL：###
 ### sudo apt-get install postgresql###
 ***
